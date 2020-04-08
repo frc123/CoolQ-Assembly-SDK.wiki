@@ -2,8 +2,8 @@
 
 ### _CQ_unpackGroupInfo
 * Parameters
-  * lpGroupInfo
+ * lpGroupInfo
 A pointer to a single group unpacked data (Base64 decrypted).
-* * lpGroupStruct
+ * lpGroupStruct
 A pointer to struct GROUPSTRUCT that is to receive unpacked data.
 * Return Value
