@@ -53,82 +53,82 @@ CQP.dll中子程序的调用都需要参数AuthCode，这个数据会在插件�
 - 消息ID低32位
 - 消息ID高32位
 
-#####返回值
+##### 返回值
 ~~不重要~~ 未知
 
 
 #### CQ_sendLikeV2
 发送赞
-#####参数
+##### 参数
 - AuthCode
 - 目标账号低32位
 - 目标账号高32位
 - 赞的次数，最多10次
 
-#####返回值
+##### 返回值
 ~~不重要~~ 未知
 
 
 #### CQ_getCookies
 取Cookies
-#####参数
+##### 参数
 - AuthCode
 
-#####返回值
+##### 返回值
 指向cookies的指针
 
 
 #### CQ_getRecord
 接收语音
-#####参数
+##### 参数
 - AuthCode
 - 收到消息中的语音文件名(file)
 - 应用所需的语音文件格式，目前支持 mp3,amr,wma,m4a,spx,ogg,wav,flac
 
-#####返回值
+##### 返回值
 语音文件的绝对路径
 
 
 #### CQ_getCsrfToken
 取CsrfToken
 即网页用到的bkn/g_tk等
-#####参数
+##### 参数
 - AuthCode
 
-#####返回值
+##### 返回值
 CsrfToken
 
 
 ####CQ_getAppDirectory
 取应用目录
-#####参数
+##### 参数
 - AuthCode
 
-#####返回值
+##### 返回值
 指向应用目录的指针
 
 
-####CQ_getLoginQQ
+#### CQ_getLoginQQ
 取登录账号
-#####参数
+##### 参数
 - AuthCode
 
-#####返回值
+##### 返回值
 登录账号（QQ号）
 
 
-####CQ_getLoginNick
+#### CQ_getLoginNick
 取登录昵称
-#####参数
+##### 参数
 - AuthCode
 
-#####返回值
+##### 返回值
 指向登录昵称的指针
 
 
-####CQ_setGroupKick
+#### CQ_setGroupKick
 置群员移除
-#####参数
+##### 参数
 - Authcode
 - 目标群号低32位
 - 目标群号高32位
@@ -136,12 +136,12 @@ CsrfToken
 - 目标帐号高32位
 - （Boolean）不再接收此人加群申请
 
-#####返回值
+##### 返回值
 ~~不重要~~ 未知
 
-####CQ_setGroupBan
+#### CQ_setGroupBan
 置群员禁言
-#####参数
+##### 参数
 - AuthCode
 - 目标群号低32位
 - 目标群号高32位
@@ -150,13 +150,13 @@ CsrfToken
 - 禁言时间低32位（禁言的时间，单位为秒。如果要解禁，这里填写0）
 - 禁言时间高32位（禁言的时间，单位为秒。如果要解禁，这里填写0）
 
-#####返回值
+##### 返回值
 ~~不重要~~ 未知
 
 
-####CQ_setGroupAdmin
+#### CQ_setGroupAdmin
 置群管理员
-#####参数
+##### 参数
 - AuthCode
 - 目标群号低32位
 - 目标群号高32位
@@ -164,13 +164,13 @@ CsrfToken
 - 目标帐号高32位
 - （Boolean）TRUE/设置管理员 FALSE/取消管理员
 
-#####返回值
+##### 返回值
 ~~不重要~~ 未知
 
 
-####CQ_setGroupSpecialTitle
+#### CQ_setGroupSpecialTitle
 置群成员专属头衔
-#####参数
+##### 参数
 - AuthCode
 - 目标群号低32位
 - 目标群号高32位
@@ -180,26 +180,26 @@ CsrfToken
 - 过期时间低32位
 - 过期时间高32位
 
-#####返回值
+##### 返回值
 ~~不重要~~ 未知
 
 
-####CQ_setGroupWholeBan
+#### CQ_setGroupWholeBan
 置全群禁言
-#####参数
+##### 参数
 - AuthCode
 - 目标群号低32位
 - 目标群号高32位
 - （Boolean）TRUE/开启 FALSE/关闭
 
-#####返回值
+##### 返回值
 ~~不重要~~ 未知
 
 
 
-####CQ_setGroupAnonymousBan
+#### CQ_setGroupAnonymousBan
 置匿名群员禁言
-#####参数
+##### 参数
 - AuthCode
 - 目标群号低32位
 - 目标群号高32位
@@ -207,25 +207,25 @@ CsrfToken
 - 禁言时间低32位（禁言的时间，单位为秒。不支持解禁）
 - 禁言时间高32位（禁言的时间，单位为秒。不支持解禁）
 
-#####返回值
+##### 返回值
 ~~不重要~~ 未知
 
 
-####CQ_setGroupAnonymous
+#### CQ_setGroupAnonymous
 置群匿名设置
-#####参数
+##### 参数
 - AuthCode
 - 目标群号低32位
 - 目标群号高32位
 - （Boolean）开启匿名
 
-#####返回值
+##### 返回值
 ~~不重要~~ 未知
 
 
-####CQ_setGroupCard
+#### CQ_setGroupCard
 置群成员名片
-#####参数
+##### 参数
 - AuthCode
 - 目标群号低32位
 - 目标群号高32位
@@ -233,36 +233,36 @@ CsrfToken
 - 目标帐号高32位
 - 指向新名片的指针
 
-#####返回值
+##### 返回值
 ~~不重要~~ 未知
 
 
-####CQ_setGroupLeave
+#### CQ_setGroupLeave
 置群退出
-#####参数
+##### 参数
 - AuthCode
 - 目标群号低32位
 - 目标群号高32位
 - （Boolean）是否解散：TRUE/解散本群(群主) FALSE/退出本群(管理、群成员)
 
-#####返回值
+##### 返回值
 ~~不重要~~ 未知
 
 
-####CQ_setDiscussLeave
+#### CQ_setDiscussLeave
 置讨论组退出
-#####参数
+##### 参数
 - AuthCode
 - 讨论组号低32位
 - 讨论组号高32位
 
-#####返回值
+##### 返回值
 ~~不重要~~ 未知
 
 
-####CQ_setFriendAddRequest
+#### CQ_setFriendAddRequest
 置好友添加请求
-#####参数
+##### 参数
 - AuthCode
 - 指向反馈标识的指针（请求事件收到的`lpResponseFlag`参数）
 - 反馈类型（REQUEST_ALLOW/通过 REQUEST_DENY/拒绝）
@@ -273,13 +273,13 @@ REQUEST_DENY	equ		2
 ```
 - 指向备注（添加后的好友备注）的指针
 
-#####返回值
+##### 返回值
 ~~不重要~~ 未知
 
 
-####CQ_setGroupAddRequestV2
+#### CQ_setGroupAddRequestV2
 置群添加请求
-#####参数
+##### 参数
 - AuthCode
 - 指向反馈标识的指针（请求事件收到的`lpResponseFlag`参数）
 - 请求类型：根据请求事件的子类型区分（REQUEST_GROUPADD/群添加 REQUEST_GROUPINVITE/群邀请）
@@ -296,13 +296,13 @@ REQUEST_DENY	equ		2
 ```
 - 指向操作理由的指针（仅REQUEST_GROUPADD且REQUEST_DENY时可用）
 
-#####返回值
+##### 返回值
 ~~不重要~~ 未知
 
 
-####CQ_addLog
+#### CQ_addLog
 添加日志
-#####参数
+##### 参数
 - AuthCode
 - 优先级：
     调试-灰色/CQLOG_DEBUG
@@ -327,23 +327,23 @@ CQLOG_FATAL		equ		40
 - 指向类型的指针
 - 指向内容的指针
 
-#####返回值
+##### 返回值
 ~~不重要~~ 未知
 
 
-####CQ_setFatal
+#### CQ_setFatal
 置致命错误提示
-#####参数
+##### 参数
 - AuthCode
 - 指向错误信息的指针
 
-#####返回值
+##### 返回值
 ~~不重要~~ 未知
 
 
-####CQ_getGroupMemberInfoV2
+#### CQ_getGroupMemberInfoV2
 取群成员信息
-#####参数
+##### 参数
 - AuthCode
 - 目标群号低32位
 - 目标群号高32位
@@ -351,46 +351,46 @@ CQLOG_FATAL		equ		40
 - 目标账号高32位
 - （Boolean）不使用缓存
 
-#####返回值
+##### 返回值
 指向群成员信息数据（打包加密）的指针
-#####封装后的子程序
+##### 封装后的子程序
 sdk.asm中的`_CQ_getGroupMemberInfo`
 该子程序会解密群成员信息数据并解包放入`GROUPMEMBERSTRUCT`结构中
 
 
-####CQ_getGroupMemberList
+#### CQ_getGroupMemberList
 取群成员列表
-#####参数
+##### 参数
 - AuthCode
 - 目标群号低32位
 - 目标群号高32位
 
-#####返回值
+##### 返回值
 指向群成员列表数据（打包加密）的指针
-#####封装后的子程序
+##### 封装后的子程序
 sdk.asm中的`_CQ_getGroupMemberList`
 该子程序会解密群成员列表数据并解包，然后将每个群成员的数据放入`GROUPMEMBERSTRUCT`结构中按顺序依次调用回调函数
 
 
-####CQ_getGroupList
+#### CQ_getGroupList
 取群列表
 #####参数
 - AuthCode
 
-#####返回值
+##### 返回值
 指向群列表数据（打包加密）的指针
-#####封装后的子程序
+##### 封装后的子程序
 sdk.asm中的`_CQ_getGroupList`
 该子程序会解密群列表数据并解包，然后将每个群的数据放入`GROUPSTRUCT`结构中按顺序依次调用回调函数
 
 
-####CQ_getStrangerInfo
+#### CQ_getStrangerInfo
 取陌生人信息
-#####参数
+##### 参数
 - AuthCode
 - 目标账号低32位
 - 目标账号高32位
 - （Boolean）不使用缓存
 
-#####返回值
+##### 返回值
 指向陌生人信息数据（打包加密）的指针
